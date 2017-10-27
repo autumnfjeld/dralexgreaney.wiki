@@ -5,6 +5,7 @@ Content specifications:
 
 ## Genaral
 * Images should be delivered in the lowest acceptable quality to minimize file size 
+* Remove all whitespace, borders etc around images--should be pure image
 
 ## Landing (home) page
 ### Image Sizes
@@ -15,6 +16,7 @@ Content specifications:
 
 ## Research Teasers
 ### Image Sizes
+* square: 350px
 ### JSON content structure
 
 
