@@ -4,7 +4,9 @@ Welcome to the dralexgreaney wiki!
 Content specifications:
 
 ## Genaral
-* Images should be delivered in the lowest acceptable quality to minimize file size 
+* Images 
+  - should be delivered in the lowest acceptable quality to minimize file size 
+  - **jpg** format 
 * Remove all whitespace, borders etc around images--should be pure image
 
 ## Landing (home) page
