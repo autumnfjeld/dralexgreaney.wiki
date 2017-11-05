@@ -24,6 +24,6 @@ Content specifications:
 #### [JSON data structure](https://github.com/autumnfjeld/dralexgreaney/blob/master/src/json-data/research-projects.json)
 
 
-## Research Teasers
-### Image Sizes
-### JSON content structure
+## Group Members
+#### Image Sizes
+#### JSON content structure
