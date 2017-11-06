@@ -13,17 +13,17 @@ Content specifications:
 
 ## Landing (home) page
 #### Image Sizes
-* desktop 1200px x  px  
-* tablet 960px x  
-* mobile 576 px x   (portrait)
-
+* Pixel height can be variable, but image will scale to fill space, if far from the given ratio.
+* desktop 1920px x (roughly) .6*width px  
+* tablet 960px x (roughly) .65*width px
+* mobile 576 px x (roughly) 1.76*width  (portrait)
 
 ## Research Teasers
 #### Image Sizes
 * square: 350px
 #### [JSON data structure](https://github.com/autumnfjeld/dralexgreaney/blob/master/src/json-data/research-projects.json)
 
-
 ## Group Members
 #### Image Sizes
+* square: 250px
 #### JSON content structure
