@@ -21,9 +21,11 @@ Content specifications:
 ## Research Teasers
 #### Image Sizes
 * square: 350px
-#### [JSON data structure](https://github.com/autumnfjeld/dralexgreaney/blob/master/src/json-data/research-projects.json)
+#### Content Data structure
+* [research-projects.json](https://github.com/autumnfjeld/dralexgreaney/blob/master/src/json-data/research-projects.json)
 
 ## Group Members
 #### Image Sizes
 * square: 250px
-#### JSON content structure
+#### Content Data structure
+ * [group-members.json](https://github.com/autumnfjeld/dralexgreaney/blob/master/src/json-data/group-members.json)
