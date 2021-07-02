@@ -1,9 +1,20 @@
 Welcome to the dralexgreaney wiki!
 
+## How to edit content
+The text content is in these json files https://github.com/autumnfjeld/dralexgreaney/tree/master/src/json-data.
+### For a non-developr :
+* Go to the main repo page https://github.com/autumnfjeld/dralexgreaney
+* Click the green Code button and download the repo
+* You will need a text editor to edit the .json files (Do not edit in Google docs or Word)
+* Open the zipped download and go the json files in this folder `dralexgreaney-master/src/json-data/`
+* Locate the content you want to edit e.g. `teaching.json` or `group-members.json`
+* If you have new [images](https://github.com/autumnfjeld/dralexgreaney/tree/master/media) for the website, read information below 
+* Send the updated text files to autumn
+
 
 Content specifications:
 
-## Genaral
+## General
 * Images 
   - should be delivered in the lowest acceptable quality to minimize file size 
   - **jpg format** 
